@@ -1,15 +1,19 @@
 # KINZORA ACADEMY website
 
-Static site: index.html, css/style.css, js/main.js, assets/.
-Open index.html in a browser, or upload the whole folder to any static host (HTTPS required for production).
+Static site (HTML, CSS, JavaScript). No build step.
 
-## Edit before launch
-- js/main.js: `WHATSAPP` (enquiry form target). Currently the number taken from the brochure; confirm it is Kinzora's.
-- Phone numbers in index.html (contact section and footer) come from the brochure; confirm or replace.
-- Brochure claim "Government Certified Coaches & Trainers" (js/main.js, WY list): confirm before publishing.
+## Run
+Open `index.html`, or serve the folder: `npx serve .` or `python3 -m http.server`.
 
-## Not built yet
-Privacy Policy, Terms & Conditions, custom 404, sitemap.xml, robots.txt, social preview image (1200x630),
-analytics (no IDs supplied; cookie banner stores a preference only), server-side form validation and rate limiting.
-The enquiry form has no backend: it validates in the browser and opens WhatsApp.
-Performance, accessibility and cross-device testing have not been run.
+## Structure
+- `index.html` : all sections (hero, about + founder, programs, why, experience, schools, gallery, FAQ, final CTA, contact)
+- `css/style.css` : design tokens and styles (light theme, orange #E87932)
+- `js/main.js` : nav, scroll reveal, form validation, hero video loader
+- `assets/images/founder.jpg` : founder photograph
+- `assets/video/` : put hero footage here (see README.txt inside)
+
+## Before launch
+- Add real hero video and poster; set `HERO` in `js/main.js`.
+- Replace gallery and school placeholders with real photographs.
+- Enquiry form currently opens the visitor's email app (mailto: kinzora.academy@gmail.com). Replace with a form service or server endpoint for real submissions.
+- Add Privacy Policy and Terms pages, founder name if wanted, verified FAQ answers, program details, sitemap.xml, robots.txt, canonical URL and social preview image.
